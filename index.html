@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LfsTechGroup™ | Web Systems &amp; Digital Solutions - lfstechgroup.com</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Encabezado igual a lfstechgroup.com -->
+  <header>
+    <a href="#home" class="logo">LfsTechGroup<sup>™</sup></a>
+    <nav>
+      <a href="#home" class="active">Home</a>
+      <a href="#services">Services</a>
+      <a href="#testimonials">Testimonials</a>
+      <div class="dropdown">
+        <button class="dropbtn" type="button">Legal ▾</button>
+        <div class="dropdown-content">
+          <a href="javascript:void(0)" onclick="abrirDocumentoLegal('privacy')">Privacy Policy</a>
+          <a href="javascript:void(0)" onclick="abrirDocumentoLegal('terms')">Terms of Service</a>
+          <a href="javascript:void(0)" onclick="abrirDocumentoLegal('cookies')">Cookies Policy</a>
+          <a href="javascript:void(0)" onclick="abrirDocumentoLegal('disclaimer')">Disclaimer</a>
+          <a href="javascript:void(0)" onclick="abrirDocumentoLegal('refund')">Refund Policy</a>
+        </div>
+      </div>
+      <a href="#contact-request" class="btn-nav-contact">Contact Us</a>
+    </nav>
+  </header>
+
+  <!-- Sección Hero con Fondo Movible -->
+  <div class="hero" id="home">
+    <div class="hero-slides">
+      <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1920&q=80');"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1920&q=80');"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1920&q=80');"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <h1>Custom Web Systems &amp; Proven Digital Solutions</h1>
+      <p>LFS Tech Group LLC develops scalable business web applications, management portals, and digital architectures tailored to elevate your company's operations.</p>
+      <a href="#contact-request" class="btn-coral">Get Started</a>
+    </div>
+
+    <div class="hero-dots">
+      <button class="dot active" type="button" onclick="cambiarSlide(0)" aria-label="Slide 1"></button>
+      <button class="dot" type="button" onclick="cambiarSlide(1)" aria-label="Slide 2"></button>
+      <button class="dot" type="button" onclick="cambiarSlide(2)" aria-label="Slide 3"></button>
+    </div>
+  </div>
+
+  <!-- Catálogo de Sistemas Web -->
+  <section id="services">
+    <div class="section-title">
+      <h2>Enterprise Web Systems &amp; Services</h2>
+      <p>End-to-end web engineering designed for automation, client acquisition, and operational control.</p>
+    </div>
+    <div class="services-grid">
+      <div class="card">
+        <div>
+          <h3>Corporate Web &amp; Lead Capture</h3>
+          <p>High-conversion corporate platforms with automated client request registration, SEO architecture, and responsive design.</p>
+        </div>
+        <div>
+          <div class="price">$350 <span>USD / one-time</span></div>
+          <button class="btn-outline" type="button" onclick="seleccionarServicio('Corporate Web & Lead Capture')">Request System</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>Cloud POS &amp; Inventory System</h3>
+          <p>Real-time stock tracking, electronic invoicing, multi-branch sales analytics, and role-based access control.</p>
+        </div>
+        <div>
+          <div class="price">$850 <span>USD / one-time</span></div>
+          <button class="btn-outline" type="button" onclick="seleccionarServicio('Cloud POS & Inventory System')">Request System</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>Booking &amp; Client Portal</h3>
+          <p>Automated scheduling system for clinics, restaurants, and service firms with automated email confirmations.</p>
+        </div>
+        <div>
+          <div class="price">$600 <span>USD / one-time</span></div>
+          <button class="btn-outline" type="button" onclick="seleccionarServicio('Booking & Client Portal')">Request System</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>Custom ERP &amp; SaaS Development</h3>
+          <p>Bespoke web applications built from scratch with custom APIs, executive dashboards, and workflow automation.</p>
+        </div>
+        <div>
+          <div class="price">$1,500+ <span>USD / custom quote</span></div>
+          <button class="btn-outline" type="button" onclick="seleccionarServicio('Custom ERP & SaaS Development')">Request System</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Testimonios -->
+  <section id="testimonials">
+    <div class="section-title">
+      <h2>Client Testimonials</h2>
+      <p>What business owners say about working with LFS Tech Group LLC.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"LFS Tech Group built our entire inventory and order management portal. We eliminated manual spreadsheets and cut order processing time in half."</p>
+        <div class="client-info">
+          <strong>Marcus Vance</strong>
+          <span>Operations Director, Vance Logistics</span>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Professional execution from day one. Their custom request registration platform streamlined how we onboard B2B clients across North America."</p>
+        <div class="client-info">
+          <strong>Elena Morales</strong>
+          <span>Founder, Morales Consulting Group</span>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Clear timelines, transparent legal agreements, and rock-solid code. Our booking web system has been running smoothly without a single issue."</p>
+        <div class="client-info">
+          <strong>David Thornton</strong>
+          <span>Managing Partner, Thornton Clinics</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Registro de Solicitud (Sin WhatsApp) -->
+  <section id="contact-request">
+    <div class="section-title">
+      <h2>Project Request Registration</h2>
+      <p>Submit your business system requirements below. No messaging apps required—track your request directly via ticket ID.</p>
+    </div>
+
+    <div class="request-wrapper">
+      <form id="formSolicitud">
+        <div id="mensajeExito" class="alert-success"></div>
+
+        <div class="form-group">
+          <label for="nombre">Full Name *</label>
+          <input type="text" id="nombre" placeholder="e.g. John Carter" required />
+        </div>
+
+        <div class="form-group">
+          <label for="empresa">Company / Business Name *</label>
+          <input type="text" id="empresa" placeholder="e.g. Carter Enterprises LLC" required />
+        </div>
+
+        <div class="form-group">
+          <label for="correo">Business Email Address *</label>
+          <input type="email" id="correo" placeholder="john@company.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="tipoSistema">Required Web System *</label>
+          <select id="tipoSistema" required>
+            <option value="">-- Select a solution --</option>
+            <option value="Corporate Web & Lead Capture">Corporate Web &amp; Lead Capture ($350)</option>
+            <option value="Cloud POS & Inventory System">Cloud POS &amp; Inventory System ($850)</option>
+            <option value="Booking & Client Portal">Booking &amp; Client Portal ($600)</option>
+            <option value="Custom ERP & SaaS Development">Custom ERP &amp; SaaS Development ($1,500+)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="detalles">Project Scope &amp; Requirements *</label>
+          <textarea id="detalles" rows="4" placeholder="Describe the workflows, features, or integrations your business needs..." required></textarea>
+        </div>
+
+        <div class="checkbox-legal">
+          <input type="checkbox" id="aceptoTerminos" required />
+          <label for="aceptoTerminos">
+            I agree to the <a href="javascript:void(0)" onclick="abrirDocumentoLegal('terms')">Terms of Service</a> and <a href="javascript:void(0)" onclick="abrirDocumentoLegal('privacy')">Privacy Policy</a> of LFS Tech Group LLC.
+          </label>
+        </div>
+
+        <button type="submit" class="btn-coral btn-full">Submit Request</button>
+      </form>
+
+      <!-- Panel de Seguimiento de Solicitudes -->
+      <div class="tickets-panel">
+        <div>
+          <h3>Registered Requests Log</h3>
+          <p class="panel-subtitle">Each submission generates an official reference code for follow-up.</p>
+          <div id="listaTickets" class="tickets-list"></div>
+        </div>
+
+        <div class="panel-footer">
+          <strong>LFS Tech Group LLC</strong><br />
+          30 N Gould St Ste R, Sheridan, WY 82801, USA<br />
+          Direct Inquiries: <a href="mailto:fernandezsurubileandro@gmail.com">fernandezsurubileandro@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Corporativo -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>LfsTechGroup™</h3>
+        <p>Pioneering digital marketing &amp; custom web system innovations to elevate your brand's online presence.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact-request">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="javascript:void(0)" onclick="abrirDocumentoLegal('privacy')">Privacy Policy</a></li>
+          <li><a href="javascript:void(0)" onclick="abrirDocumentoLegal('terms')">Terms of Service</a></li>
+          <li><a href="javascript:void(0)" onclick="abrirDocumentoLegal('cookies')">Cookies Policy</a></li>
+          <li><a href="javascript:void(0)" onclick="abrirDocumentoLegal('disclaimer')">Disclaimer</a></li>
+          <li><a href="javascript:void(0)" onclick="abrirDocumentoLegal('refund')">Refund Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="contact-item">
+          <span>📍</span>
+          <span>30 N Gould St Ste R, Sheridan, Wyoming, 82801, United States</span>
+        </div>
+        <div class="contact-item">
+          <span>✉️</span>
+          <button id="btnEmail" class="reveal-email" type="button" onclick="revelarCorreo()">Click to reveal email</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 LFS Tech Group LLC (lfstechgroup.com). All rights reserved.</span>
+      <span>30 N Gould St Ste R, Sheridan, WY 82801, United States</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
